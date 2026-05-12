@@ -1,0 +1,585 @@
+job_title,skill
+Data Engineer,python
+Data Engineer,sql
+Data Engineer,etl
+Data Engineer,spark
+Data Engineer,kafka
+Data Engineer,airflow
+Data Engineer,docker
+Data Engineer,kubernetes
+Data Engineer,aws
+Data Engineer,data pipelines
+Data Engineer,postgresql
+Data Engineer,mysql
+Data Engineer,mongodb
+Data Engineer,redshift
+Data Engineer,bigquery
+Data Engineer,hadoop
+Data Engineer,hive
+Data Engineer,scala
+Data Engineer,linux
+Data Engineer,git
+Data Engineer,dbt
+Data Engineer,data modelling
+Data Engineer,data warehouse
+Data Engineer,rest api
+Data Engineer,terraform
+Data Engineer,ci/cd
+Data Engineer,azure
+Data Engineer,gcp
+Senior Data Engineer,python
+Senior Data Engineer,sql
+Senior Data Engineer,etl
+Senior Data Engineer,spark
+Senior Data Engineer,kafka
+Senior Data Engineer,airflow
+Senior Data Engineer,docker
+Senior Data Engineer,kubernetes
+Senior Data Engineer,aws
+Senior Data Engineer,data pipelines
+Senior Data Engineer,redshift
+Senior Data Engineer,bigquery
+Senior Data Engineer,hadoop
+Senior Data Engineer,scala
+Senior Data Engineer,dbt
+Senior Data Engineer,data modelling
+Senior Data Engineer,data warehouse
+Senior Data Engineer,terraform
+Senior Data Engineer,ci/cd
+Senior Data Engineer,data architecture
+Senior Data Engineer,azure
+Senior Data Engineer,gcp
+Senior Data Engineer,postgresql
+Senior Data Engineer,mongodb
+Senior Data Engineer,linux
+Senior Data Engineer,git
+Senior Data Engineer,data governance
+Junior Data Engineer,python
+Junior Data Engineer,sql
+Junior Data Engineer,etl
+Junior Data Engineer,data pipelines
+Junior Data Engineer,airflow
+Junior Data Engineer,spark
+Junior Data Engineer,aws
+Junior Data Engineer,postgresql
+Junior Data Engineer,mysql
+Junior Data Engineer,git
+Junior Data Engineer,linux
+Junior Data Engineer,docker
+Junior Data Engineer,data warehouse
+Junior Data Engineer,data modelling
+Junior Data Engineer,mongodb
+Junior Data Engineer,bigquery
+Data Scientist,python
+Data Scientist,machine learning
+Data Scientist,sql
+Data Scientist,statistics
+Data Scientist,numpy
+Data Scientist,pandas
+Data Scientist,scikit-learn
+Data Scientist,deep learning
+Data Scientist,data visualization
+Data Scientist,feature engineering
+Data Scientist,pytorch
+Data Scientist,tensorflow
+Data Scientist,tableau
+Data Scientist,aws
+Data Scientist,spark
+Data Scientist,a/b testing
+Data Scientist,jupyter notebook
+Data Scientist,git
+Data Scientist,model deployment
+Data Scientist,nlp
+Data Scientist,regression
+Data Scientist,classification
+Data Scientist,data analysis
+Data Scientist,matplotlib
+Data Scientist,power bi
+Senior Data Scientist,python
+Senior Data Scientist,machine learning
+Senior Data Scientist,sql
+Senior Data Scientist,statistics
+Senior Data Scientist,numpy
+Senior Data Scientist,pandas
+Senior Data Scientist,scikit-learn
+Senior Data Scientist,deep learning
+Senior Data Scientist,pytorch
+Senior Data Scientist,tensorflow
+Senior Data Scientist,feature engineering
+Senior Data Scientist,model deployment
+Senior Data Scientist,mlflow
+Senior Data Scientist,spark
+Senior Data Scientist,aws
+Senior Data Scientist,a/b testing
+Senior Data Scientist,nlp
+Senior Data Scientist,data architecture
+Senior Data Scientist,git
+Senior Data Scientist,docker
+Senior Data Scientist,kubernetes
+Senior Data Scientist,research
+Senior Data Scientist,experimentation
+Data Analyst,sql
+Data Analyst,python
+Data Analyst,excel
+Data Analyst,tableau
+Data Analyst,power bi
+Data Analyst,data visualization
+Data Analyst,pandas
+Data Analyst,numpy
+Data Analyst,statistics
+Data Analyst,data analysis
+Data Analyst,reporting
+Data Analyst,mysql
+Data Analyst,postgresql
+Data Analyst,google analytics
+Data Analyst,data extraction
+Data Analyst,pivot tables
+Data Analyst,looker
+Data Analyst,statistical analysis
+Data Analyst,dashboards
+Data Analyst,git
+Business Intelligence Analyst,sql
+Business Intelligence Analyst,power bi
+Business Intelligence Analyst,tableau
+Business Intelligence Analyst,excel
+Business Intelligence Analyst,data visualization
+Business Intelligence Analyst,reporting
+Business Intelligence Analyst,dashboards
+Business Intelligence Analyst,data modelling
+Business Intelligence Analyst,etl
+Business Intelligence Analyst,data warehouse
+Business Intelligence Analyst,looker
+Business Intelligence Analyst,python
+Business Intelligence Analyst,statistics
+Business Intelligence Analyst,mysql
+Business Intelligence Analyst,postgresql
+Business Intelligence Analyst,data analysis
+Business Intelligence Analyst,kpi
+Analytics Engineer,sql
+Analytics Engineer,dbt
+Analytics Engineer,python
+Analytics Engineer,data modelling
+Analytics Engineer,data warehouse
+Analytics Engineer,bigquery
+Analytics Engineer,redshift
+Analytics Engineer,snowflake
+Analytics Engineer,airflow
+Analytics Engineer,tableau
+Analytics Engineer,power bi
+Analytics Engineer,git
+Analytics Engineer,etl
+Analytics Engineer,data pipelines
+Analytics Engineer,looker
+Analytics Engineer,postgresql
+Analytics Engineer,spark
+Analytics Engineer,aws
+Analytics Engineer,data governance
+Machine Learning Engineer,python
+Machine Learning Engineer,machine learning
+Machine Learning Engineer,deep learning
+Machine Learning Engineer,numpy
+Machine Learning Engineer,pandas
+Machine Learning Engineer,scikit-learn
+Machine Learning Engineer,pytorch
+Machine Learning Engineer,tensorflow
+Machine Learning Engineer,feature engineering
+Machine Learning Engineer,model deployment
+Machine Learning Engineer,mlflow
+Machine Learning Engineer,docker
+Machine Learning Engineer,kubernetes
+Machine Learning Engineer,sql
+Machine Learning Engineer,spark
+Machine Learning Engineer,aws
+Machine Learning Engineer,git
+Machine Learning Engineer,linux
+Machine Learning Engineer,ci/cd
+Machine Learning Engineer,fastapi
+Machine Learning Engineer,data pipelines
+Machine Learning Engineer,a/b testing
+Machine Learning Engineer,nlp
+MLOps Engineer,python
+MLOps Engineer,mlflow
+MLOps Engineer,docker
+MLOps Engineer,kubernetes
+MLOps Engineer,machine learning
+MLOps Engineer,model deployment
+MLOps Engineer,ci/cd
+MLOps Engineer,aws
+MLOps Engineer,airflow
+MLOps Engineer,terraform
+MLOps Engineer,git
+MLOps Engineer,linux
+MLOps Engineer,monitoring
+MLOps Engineer,data pipelines
+MLOps Engineer,fastapi
+MLOps Engineer,azure
+MLOps Engineer,gcp
+MLOps Engineer,kubeflow
+MLOps Engineer,jenkins
+MLOps Engineer,prometheus
+AI Engineer,python
+AI Engineer,deep learning
+AI Engineer,machine learning
+AI Engineer,llm
+AI Engineer,prompt engineering
+AI Engineer,fastapi
+AI Engineer,git
+AI Engineer,pytorch
+AI Engineer,generative ai
+AI Engineer,numpy
+AI Engineer,pandas
+AI Engineer,langchain
+AI Engineer,hugging face
+AI Engineer,docker
+AI Engineer,tensorflow
+AI Engineer,nlp
+AI Engineer,vector database
+AI Engineer,openai
+AI Engineer,rag
+AI Engineer,transformers
+NLP Engineer,python
+NLP Engineer,nlp
+NLP Engineer,natural language processing
+NLP Engineer,transformers
+NLP Engineer,hugging face
+NLP Engineer,bert
+NLP Engineer,pytorch
+NLP Engineer,deep learning
+NLP Engineer,machine learning
+NLP Engineer,spacy
+NLP Engineer,nltk
+NLP Engineer,text classification
+NLP Engineer,sql
+NLP Engineer,tensorflow
+NLP Engineer,git
+NLP Engineer,sentiment analysis
+NLP Engineer,named entity recognition
+NLP Engineer,jupyter notebook
+Computer Vision Engineer,python
+Computer Vision Engineer,computer vision
+Computer Vision Engineer,cnn
+Computer Vision Engineer,deep learning
+Computer Vision Engineer,pytorch
+Computer Vision Engineer,tensorflow
+Computer Vision Engineer,opencv
+Computer Vision Engineer,image classification
+Computer Vision Engineer,transfer learning
+Computer Vision Engineer,machine learning
+Computer Vision Engineer,numpy
+Computer Vision Engineer,object detection
+Computer Vision Engineer,docker
+Computer Vision Engineer,git
+Computer Vision Engineer,yolo
+Computer Vision Engineer,cuda
+Computer Vision Engineer,gpu computing
+Computer Vision Engineer,data augmentation
+Deep Learning Engineer,python
+Deep Learning Engineer,deep learning
+Deep Learning Engineer,pytorch
+Deep Learning Engineer,neural network
+Deep Learning Engineer,cnn
+Deep Learning Engineer,machine learning
+Deep Learning Engineer,tensorflow
+Deep Learning Engineer,lstm
+Deep Learning Engineer,transformer
+Deep Learning Engineer,cuda
+Deep Learning Engineer,numpy
+Deep Learning Engineer,git
+Deep Learning Engineer,gpu computing
+Deep Learning Engineer,model optimization
+Deep Learning Engineer,transfer learning
+Deep Learning Engineer,rnn
+Deep Learning Engineer,hugging face
+Deep Learning Engineer,attention mechanism
+LLM Engineer,python
+LLM Engineer,llm
+LLM Engineer,large language model
+LLM Engineer,generative ai
+LLM Engineer,rag
+LLM Engineer,langchain
+LLM Engineer,hugging face
+LLM Engineer,prompt engineering
+LLM Engineer,fine tuning
+LLM Engineer,pytorch
+LLM Engineer,transformers
+LLM Engineer,bert
+LLM Engineer,openai
+LLM Engineer,vector database
+LLM Engineer,fastapi
+LLM Engineer,docker
+LLM Engineer,git
+LLM Engineer,nlp
+LLM Engineer,embeddings
+Generative AI Engineer,python
+Generative AI Engineer,generative ai
+Generative AI Engineer,llm
+Generative AI Engineer,langchain
+Generative AI Engineer,openai
+Generative AI Engineer,hugging face
+Generative AI Engineer,prompt engineering
+Generative AI Engineer,rag
+Generative AI Engineer,vector database
+Generative AI Engineer,pytorch
+Generative AI Engineer,fastapi
+Generative AI Engineer,docker
+Generative AI Engineer,git
+Generative AI Engineer,fine tuning
+Generative AI Engineer,transformers
+Generative AI Engineer,embeddings
+Generative AI Engineer,nlp
+Generative AI Engineer,stable diffusion
+Software Engineer,python
+Software Engineer,java
+Software Engineer,sql
+Software Engineer,git
+Software Engineer,data structures
+Software Engineer,algorithms
+Software Engineer,rest api
+Software Engineer,docker
+Software Engineer,aws
+Software Engineer,linux
+Software Engineer,problem solving
+Software Engineer,object oriented programming
+Software Engineer,spring boot
+Software Engineer,microservices
+Software Engineer,postgresql
+Software Engineer,mysql
+Software Engineer,ci/cd
+Software Engineer,unit testing
+Software Engineer,agile
+Backend Developer,python
+Backend Developer,java
+Backend Developer,node.js
+Backend Developer,sql
+Backend Developer,rest api
+Backend Developer,postgresql
+Backend Developer,mysql
+Backend Developer,mongodb
+Backend Developer,docker
+Backend Developer,kubernetes
+Backend Developer,aws
+Backend Developer,git
+Backend Developer,linux
+Backend Developer,microservices
+Backend Developer,spring boot
+Backend Developer,fastapi
+Backend Developer,django
+Backend Developer,redis
+Backend Developer,ci/cd
+Backend Developer,unit testing
+Backend Developer,agile
+Frontend Developer,javascript
+Frontend Developer,react
+Frontend Developer,html
+Frontend Developer,css
+Frontend Developer,typescript
+Frontend Developer,node.js
+Frontend Developer,git
+Frontend Developer,rest api
+Frontend Developer,webpack
+Frontend Developer,responsive design
+Frontend Developer,vue.js
+Frontend Developer,angular
+Frontend Developer,redux
+Frontend Developer,sass
+Frontend Developer,jest
+Frontend Developer,figma
+Frontend Developer,agile
+Frontend Developer,ci/cd
+Full Stack Developer,javascript
+Full Stack Developer,python
+Full Stack Developer,react
+Full Stack Developer,node.js
+Full Stack Developer,html
+Full Stack Developer,css
+Full Stack Developer,sql
+Full Stack Developer,mongodb
+Full Stack Developer,postgresql
+Full Stack Developer,rest api
+Full Stack Developer,git
+Full Stack Developer,docker
+Full Stack Developer,aws
+Full Stack Developer,typescript
+Full Stack Developer,django
+Full Stack Developer,spring boot
+Full Stack Developer,redis
+Full Stack Developer,ci/cd
+Full Stack Developer,agile
+Full Stack Developer,microservices
+Java Developer,java
+Java Developer,spring boot
+Java Developer,sql
+Java Developer,rest api
+Java Developer,microservices
+Java Developer,maven
+Java Developer,hibernate
+Java Developer,postgresql
+Java Developer,mysql
+Java Developer,docker
+Java Developer,kubernetes
+Java Developer,git
+Java Developer,aws
+Java Developer,junit
+Java Developer,ci/cd
+Java Developer,object oriented programming
+Java Developer,agile
+Java Developer,linux
+DevOps Engineer,docker
+DevOps Engineer,kubernetes
+DevOps Engineer,jenkins
+DevOps Engineer,terraform
+DevOps Engineer,ansible
+DevOps Engineer,aws
+DevOps Engineer,azure
+DevOps Engineer,gcp
+DevOps Engineer,linux
+DevOps Engineer,ci/cd
+DevOps Engineer,git
+DevOps Engineer,python
+DevOps Engineer,bash
+DevOps Engineer,monitoring
+DevOps Engineer,prometheus
+DevOps Engineer,grafana
+DevOps Engineer,helm
+DevOps Engineer,gitlab
+DevOps Engineer,nginx
+DevOps Engineer,infrastructure as code
+Cloud Engineer,aws
+Cloud Engineer,azure
+Cloud Engineer,gcp
+Cloud Engineer,terraform
+Cloud Engineer,kubernetes
+Cloud Engineer,docker
+Cloud Engineer,linux
+Cloud Engineer,python
+Cloud Engineer,bash
+Cloud Engineer,ci/cd
+Cloud Engineer,git
+Cloud Engineer,networking
+Cloud Engineer,infrastructure as code
+Cloud Engineer,monitoring
+Cloud Engineer,security
+Cloud Engineer,ansible
+Cloud Engineer,helm
+Cloud Engineer,microservices
+Cloud Engineer,jenkins
+Site Reliability Engineer,linux
+Site Reliability Engineer,python
+Site Reliability Engineer,kubernetes
+Site Reliability Engineer,docker
+Site Reliability Engineer,aws
+Site Reliability Engineer,terraform
+Site Reliability Engineer,monitoring
+Site Reliability Engineer,prometheus
+Site Reliability Engineer,grafana
+Site Reliability Engineer,ci/cd
+Site Reliability Engineer,git
+Site Reliability Engineer,bash
+Site Reliability Engineer,incident management
+Site Reliability Engineer,alerting
+Site Reliability Engineer,ansible
+Site Reliability Engineer,infrastructure as code
+Site Reliability Engineer,networking
+Site Reliability Engineer,jenkins
+Database Administrator,sql
+Database Administrator,postgresql
+Database Administrator,mysql
+Database Administrator,oracle
+Database Administrator,sql server
+Database Administrator,database design
+Database Administrator,performance tuning
+Database Administrator,backup recovery
+Database Administrator,data modelling
+Database Administrator,indexing
+Database Administrator,replication
+Database Administrator,linux
+Database Administrator,python
+Database Administrator,mongodb
+Database Administrator,redis
+Database Administrator,aws rds
+Database Developer,sql
+Database Developer,postgresql
+Database Developer,mysql
+Database Developer,oracle
+Database Developer,stored procedures
+Database Developer,database design
+Database Developer,data modelling
+Database Developer,etl
+Database Developer,python
+Database Developer,performance tuning
+Database Developer,indexing
+Database Developer,aws
+Database Developer,git
+Salesforce Developer,salesforce
+Salesforce Developer,apex
+Salesforce Developer,visualforce
+Salesforce Developer,soql
+Salesforce Developer,lightning
+Salesforce Developer,salesforce crm
+Salesforce Developer,javascript
+Salesforce Developer,rest api
+Salesforce Developer,git
+Salesforce Developer,salesforce admin
+Salesforce Developer,flow
+Salesforce Developer,integration
+Android Developer,android
+Android Developer,java
+Android Developer,kotlin
+Android Developer,android studio
+Android Developer,rest api
+Android Developer,sqlite
+Android Developer,git
+Android Developer,firebase
+Android Developer,mvvm
+Android Developer,retrofit
+Android Developer,unit testing
+Android Developer,xml
+Android Developer,agile
+iOS Developer,swift
+iOS Developer,objective-c
+iOS Developer,xcode
+iOS Developer,rest api
+iOS Developer,git
+iOS Developer,firebase
+iOS Developer,mvvm
+iOS Developer,core data
+iOS Developer,cocoapods
+iOS Developer,agile
+iOS Developer,unit testing
+iOS Developer,uikit
+iOS Developer,swiftui
+Data Architect,data modelling
+Data Architect,data warehouse
+Data Architect,sql
+Data Architect,etl
+Data Architect,spark
+Data Architect,aws
+Data Architect,azure
+Data Architect,gcp
+Data Architect,bigquery
+Data Architect,redshift
+Data Architect,snowflake
+Data Architect,dbt
+Data Architect,data governance
+Data Architect,data pipelines
+Data Architect,python
+Data Architect,hadoop
+Data Architect,kafka
+Data Architect,terraform
+Data Architect,data strategy
+AI Product Engineer,python
+AI Product Engineer,machine learning
+AI Product Engineer,llm
+AI Product Engineer,product management
+AI Product Engineer,fastapi
+AI Product Engineer,docker
+AI Product Engineer,aws
+AI Product Engineer,generative ai
+AI Product Engineer,langchain
+AI Product Engineer,rest api
+AI Product Engineer,git
+AI Product Engineer,data analysis
+AI Product Engineer,prompt engineering
+AI Product Engineer,sql
+AI Product Engineer,agile
+AI Product Engineer,rag

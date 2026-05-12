@@ -1,0 +1,243 @@
+Skill ID,Skill Name,Category
+529,Talent Acquisition,HR & Recruitment
+530,Recruitment,HR & Recruitment
+531,Sourcing,HR & Recruitment
+532,Headhunting,HR & Recruitment
+533,Campus Recruitment,HR & Recruitment
+534,Lateral Hiring,HR & Recruitment
+535,Job Posting,HR & Recruitment
+536,Resume Screening,HR & Recruitment
+537,Candidate Assessment,HR & Recruitment
+538,Background Verification,HR & Recruitment
+539,Offer Negotiation,HR & Recruitment
+540,Onboarding,HR & Recruitment
+541,Exit Interview,HR & Recruitment
+542,Applicant Tracking System,HR & Recruitment
+543,ATS,HR & Recruitment
+544,LinkedIn Recruiter,HR & Recruitment
+545,Naukri,HR & Recruitment
+546,Indeed,HR & Recruitment
+547,Boolean Search,HR & Recruitment
+548,Job Analysis,HR & Recruitment
+549,Job Description Writing,HR & Recruitment
+550,Workforce Planning,HR & Recruitment
+551,Succession Planning,HR & Recruitment
+552,HR Analytics,HR & Recruitment
+553,HR Metrics,HR & Recruitment
+554,Employer Branding,HR & Recruitment
+555,Employee Value Proposition,HR & Recruitment
+556,Diversity Hiring,HR & Recruitment
+557,DEIB,HR & Recruitment
+558,Payroll,HR Operations
+559,Payroll Processing,HR Operations
+560,Payroll Management,HR Operations
+561,Attendance Management,HR Operations
+562,Leave Management,HR Operations
+563,HRMS,HR Operations
+564,HRIS,HR Operations
+565,SAP HR,HR Operations
+566,SAP HCM,HR Operations
+567,Workday,HR Operations
+568,BambooHR,HR Operations
+569,Zoho People,HR Operations
+570,Darwinbox,HR Operations
+571,GreytHR,HR Operations
+572,Keka HR,HR Operations
+573,PF,HR Operations
+574,ESI,HR Operations
+575,Provident Fund,HR Operations
+576,Gratuity,HR Operations
+577,Statutory Compliance,HR Operations
+578,Labour Law,HR Operations
+579,Employment Law,HR Operations
+580,POSH,HR Operations
+581,HR Compliance,HR Operations
+582,HR Policies,HR Operations
+583,HR Documentation,HR Operations
+584,Offer Letter,HR Operations
+585,Appointment Letter,HR Operations
+586,HR Audit,HR Operations
+587,Compensation and Benefits,HR Operations
+588,Salary Structuring,HR Operations
+589,Incentive Planning,HR Operations
+590,Performance Management,Performance & Learning
+591,Performance Appraisal,Performance & Learning
+592,KRA,Performance & Learning
+593,KPI,Performance & Learning
+594,OKR,Performance & Learning
+595,360 Degree Feedback,Performance & Learning
+596,Performance Review,Performance & Learning
+597,Goal Setting,Performance & Learning
+598,Employee Engagement,Performance & Learning
+599,Employee Relations,Performance & Learning
+600,Employee Retention,Performance & Learning
+601,Attrition Analysis,Performance & Learning
+602,Training and Development,Performance & Learning
+603,Learning and Development,Performance & Learning
+604,L&D,Performance & Learning
+605,Training Need Analysis,Performance & Learning
+606,TNA,Performance & Learning
+607,E-Learning,Performance & Learning
+608,Instructional Design,Performance & Learning
+609,LMS,Performance & Learning
+610,Learning Management System,Performance & Learning
+611,Organizational Development,Performance & Learning
+612,Change Management,Performance & Learning
+613,Leadership Development,Performance & Learning
+614,Coaching,Performance & Learning
+615,Mentoring,Performance & Learning
+616,Negotiation,Business & Soft Skills
+617,Problem Solving,Business & Soft Skills
+618,Critical Thinking,Business & Soft Skills
+619,Decision Making,Business & Soft Skills
+620,Analytical Thinking,Business & Soft Skills
+621,Communication,Business & Soft Skills
+622,Verbal Communication,Business & Soft Skills
+623,Written Communication,Business & Soft Skills
+624,Presentation Skills,Business & Soft Skills
+625,Public Speaking,Business & Soft Skills
+626,Active Listening,Business & Soft Skills
+627,Interpersonal Skills,Business & Soft Skills
+628,Team Management,Business & Soft Skills
+629,Team Leadership,Business & Soft Skills
+630,People Management,Business & Soft Skills
+631,Conflict Resolution,Business & Soft Skills
+632,Stakeholder Management,Business & Soft Skills
+633,Client Management,Business & Soft Skills
+634,Relationship Building,Business & Soft Skills
+635,Networking,Business & Soft Skills
+636,Time Management,Business & Soft Skills
+637,Multitasking,Business & Soft Skills
+638,Adaptability,Business & Soft Skills
+639,Attention to Detail,Business & Soft Skills
+640,Emotional Intelligence,Business & Soft Skills
+641,Empathy,Business & Soft Skills
+642,Cultural Sensitivity,Business & Soft Skills
+643,Cross Functional Collaboration,Business & Soft Skills
+644,Report Writing,Business & Soft Skills
+645,Business Communication,Business & Soft Skills
+646,Business Analysis,Business & Management
+647,Business Development,Business & Management
+648,Strategic Planning,Business & Management
+649,Strategy,Business & Management
+650,Operations Management,Business & Management
+651,Project Management,Business & Management
+652,Program Management,Business & Management
+653,Product Management,Business & Management
+654,Vendor Management,Business & Management
+655,Contract Management,Business & Management
+656,Budget Management,Business & Management
+657,Cost Optimization,Business & Management
+658,P&L Management,Business & Management
+659,Revenue Generation,Business & Management
+660,Account Management,Business & Management
+661,Key Account Management,Business & Management
+662,CRM,Business & Management
+663,Salesforce,Business & Management
+664,Zoho CRM,Business & Management
+665,HubSpot,Business & Management
+666,Sales,Sales & Marketing
+667,B2B Sales,Sales & Marketing
+668,B2C Sales,Sales & Marketing
+669,Inside Sales,Sales & Marketing
+670,Outside Sales,Sales & Marketing
+671,Field Sales,Sales & Marketing
+672,Cold Calling,Sales & Marketing
+673,Lead Generation,Sales & Marketing
+674,Lead Qualification,Sales & Marketing
+675,Pipeline Management,Sales & Marketing
+676,Sales Forecasting,Sales & Marketing
+677,Sales Performance,Sales & Marketing
+678,Target Achievement,Sales & Marketing
+679,Upselling,Sales & Marketing
+680,Cross Selling,Sales & Marketing
+681,Channel Sales,Sales & Marketing
+682,Distribution Management,Sales & Marketing
+683,Retail Sales,Sales & Marketing
+684,FMCG Sales,Sales & Marketing
+685,Digital Marketing,Sales & Marketing
+686,Social Media Marketing,Sales & Marketing
+687,Content Marketing,Sales & Marketing
+688,SEO,Sales & Marketing
+689,SEM,Sales & Marketing
+690,Google Ads,Sales & Marketing
+691,Email Marketing,Sales & Marketing
+692,Brand Management,Sales & Marketing
+693,Market Research,Sales & Marketing
+694,Competitor Analysis,Sales & Marketing
+695,Customer Acquisition,Sales & Marketing
+696,Customer Retention,Sales & Marketing
+697,Customer Success,Sales & Marketing
+698,Customer Service,Sales & Marketing
+699,Customer Experience,Sales & Marketing
+700,Finance,Finance & Accounting
+701,Accounting,Finance & Accounting
+702,Financial Analysis,Finance & Accounting
+703,Financial Reporting,Finance & Accounting
+704,Financial Modelling,Finance & Accounting
+705,Budgeting,Finance & Accounting
+706,Forecasting,Finance & Accounting
+707,MIS Reporting,Finance & Accounting
+708,MIS,Finance & Accounting
+709,Tally,Finance & Accounting
+710,SAP FICO,Finance & Accounting
+711,QuickBooks,Finance & Accounting
+712,GST,Finance & Accounting
+713,Taxation,Finance & Accounting
+714,TDS,Finance & Accounting
+715,Auditing,Finance & Accounting
+716,Internal Audit,Finance & Accounting
+717,Accounts Payable,Finance & Accounting
+718,Accounts Receivable,Finance & Accounting
+719,Bank Reconciliation,Finance & Accounting
+720,Bookkeeping,Finance & Accounting
+721,Cost Accounting,Finance & Accounting
+722,Management Accounting,Finance & Accounting
+723,Investment Banking,Finance & Accounting
+724,Equity Research,Finance & Accounting
+725,Risk Management,Finance & Accounting
+726,Compliance,Finance & Accounting
+727,KYC,Finance & Accounting
+728,AML,Finance & Accounting
+729,Operations,Operations & Supply Chain
+730,Supply Chain Management,Operations & Supply Chain
+731,Logistics,Operations & Supply Chain
+732,Inventory Management,Operations & Supply Chain
+733,Procurement,Operations & Supply Chain
+734,Vendor Negotiation,Operations & Supply Chain
+735,Warehouse Management,Operations & Supply Chain
+736,Quality Control,Operations & Supply Chain
+737,Quality Assurance,Operations & Supply Chain
+738,Six Sigma,Operations & Supply Chain
+739,Lean,Operations & Supply Chain
+740,Process Improvement,Operations & Supply Chain
+741,SOP Development,Operations & Supply Chain
+742,ERP,Operations & Supply Chain
+743,SAP MM,Operations & Supply Chain
+744,SAP SD,Operations & Supply Chain
+745,Demand Planning,Operations & Supply Chain
+746,Microsoft Excel,Productivity Tools
+747,Advanced Excel,Productivity Tools
+748,Excel,Productivity Tools
+749,Microsoft Word,Productivity Tools
+750,Microsoft PowerPoint,Productivity Tools
+751,PowerPoint,Productivity Tools
+752,Microsoft Office,Productivity Tools
+753,MS Office,Productivity Tools
+754,Google Workspace,Productivity Tools
+755,Google Sheets,Productivity Tools
+756,Google Docs,Productivity Tools
+757,Power BI,Productivity Tools
+758,Tableau,Productivity Tools
+759,Data Analysis,Productivity Tools
+760,Data Visualization,Productivity Tools
+761,Dashboard Creation,Productivity Tools
+762,VLOOKUP,Productivity Tools
+763,Pivot Tables,Productivity Tools
+764,Macros,Productivity Tools
+765,Canva,Productivity Tools
+766,Notion,Productivity Tools
+767,Slack,Productivity Tools
+768,Jira,Productivity Tools
+769,Trello,Productivity Tools
+770,Asana,Productivity Tools
